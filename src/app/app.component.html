@@ -1,27 +1,27 @@
 <header class="top-nav">
     <div class="nav-inner">
 
-        <a class="nav-brand">
+        <a class="nav-brand" routerLink="/">
             <ng-logo [size]="28" class="brand-icon" />
             <span class="brand-text">Angular Router In Depth (Signals Edition)</span>
         </a>
 
         <ul class="nav-links">
             <li>
-                <a class="nav-link">
+                <a class="nav-link" routerLink="/courses" routerLinkActive="active">
                     <span class="material-icons">grid_view</span>
                     Courses
                 </a>
             </li>
             <li>
-                <a class="nav-link">
+                <a class="nav-link" routerLink="/about" routerLinkActive="active">
                     <span class="material-icons">info</span>
                     About
                 </a>
             </li>
             @if (auth.isLoggedOut()) {
                 <li>
-                    <a class="nav-link">
+                    <a class="nav-link" routerLink="/login" routerLinkActive="active">
                         <span class="material-icons">person</span>
                         Login
                     </a>
@@ -55,7 +55,7 @@
 <confirm-dialog />
 
 <main class="app-main">
-    <!-- router-outlet goes here -->
+    <router-outlet />
 </main>
 
 <dev-toolbar />

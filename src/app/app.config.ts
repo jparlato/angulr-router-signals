@@ -17,6 +17,7 @@ import {CustomPreloadingStrategy} from './services/custom-preloading.strategy';
 
 export const appConfig: ApplicationConfig = {
     providers: [
+        provideRouter(routes),
         provideZonelessChangeDetection(),
         provideHttpClient(withInterceptorsFromDi()),
     ]
